@@ -1,0 +1,332 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f2;
+    color: #333333;
+}
+
+.header {
+    background-color: #245b45;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 40px;
+    letter-spacing: 4px;
+}
+
+.header p {
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+.menu {
+    background-color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+.menu a {
+    display: inline-block;
+    color: #245b45;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px 20px;
+}
+
+.menu a:hover {
+    color: #d49b48;
+}
+
+.banner {
+    background-color: #c6d9c9;
+    color: #245b45;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.banner h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.banner a {
+    display: inline-block;
+    background-color: #245b45;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.banner a:hover {
+    background-color: #d49b48;
+}
+
+.gioithieu {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.noidung {
+    width: 100%;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.noidung h2 {
+    color: #245b45;
+}
+
+.anhgioithieu {
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.anhgioithieu img {
+    width: 80%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.content {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: white;
+    text-align: center;
+    line-height: 1.8;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.content h2 {
+    color: #245b45;
+}
+
+.tieude {
+    text-align: center;
+    color: #245b45;
+    margin: 40px 10px 25px;
+}
+
+.hinhanh {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.hinhanh h2 {
+    color: #245b45;
+    margin-bottom: 25px;
+}
+
+.danhsachanh {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.anh {
+    width: 22%;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #dddddd;
+}
+
+.anh img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.anh p {
+    color: #245b45;
+    font-weight: bold;
+    padding: 0 5px;
+}
+
+.diemdulich {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.diem {
+    width: 28%;
+    margin: 12px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #dddddd;
+    box-sizing: border-box;
+}
+
+.diem img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.diem h3 {
+    color: #245b45;
+    padding: 0 10px;
+}
+
+.diem p {
+    padding: 0 15px 15px;
+    line-height: 1.6;
+}
+
+.tiktok {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #245b45;
+    color: white;
+    border-radius: 12px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.tiktok-noidung {
+    width: 100%;
+    line-height: 1.8;
+}
+
+.tiktok-noidung h2 {
+    color: white;
+}
+
+.tiktok-anh {
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.tiktok-anh a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.tiktok-anh img {
+    width: 300px;
+    max-width: 90%;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid white;
+    border-radius: 10px;
+}
+
+.tiktok-anh a:hover {
+    color: #f3d58a;
+}
+
+.footer {
+    background-color: #193f31;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 768px) {
+    .diem {
+        width: 42%;
+    }
+
+    .anh {
+        width: 45%;
+    }
+
+    .menu a {
+        margin: 8px;
+    }
+
+    .content {
+        margin: 25px auto;
+        width: 90%;
+    }
+
+    .tiktok {
+        width: 90%;
+    }
+
+    .banner h2 {
+        font-size: 30px;
+    }
+}
+
+
+@media screen and (max-width: 500px) {
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .banner {
+        padding: 45px 15px;
+    }
+
+    .banner h2 {
+        font-size: 26px;
+    }
+
+    .diem {
+        width: 90%;
+        margin: 12px auto;
+    }
+
+    .anh {
+        width: 90%;
+    }
+
+    .gioithieu {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .anhgioithieu img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .tiktok {
+        width: 92%;
+        padding: 20px;
+    }
+
+    .tiktok-anh img {
+        height: auto;
+    }
+
+    .menu a {
+        margin: 7px;
+    }
+}
